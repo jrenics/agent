@@ -49,7 +49,7 @@ This also runs Qwen 3.8 27B, but I have not checked it with the newer Qwen model
 
 With Qwen 4 35B A3B I can now generate a book about [Project Maya](https://github.com/mw00/project-maya)
 
-Issues that are now resolved:
+- Issues that are now resolved:
   - The current agent/harness cannot run without human intervention in the current setup.
     - They can run now
   - The speed is limited, but this might be inevitable with the current hardware.
@@ -59,12 +59,12 @@ Issues that are now resolved:
   - Local codex or qwen code does not show version number
     - Qwen Code needs to run `npm run bundle`.
 
-Issues worth noting:
+- Issues worth noting:
   - Claude Code needs litellm to use Qwen as its auto mode classifier
 
-Issues remaining:
+- Issues remaining:
   - Local codex does not have a usable web search tool
 
 ### Change Log
-  10/20/26: initial
-  12/17/26: update with new learnings
+  - 10/20/26: initial
+  - 12/17/26: update with new learnings
